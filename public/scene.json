@@ -112,7 +112,7 @@
                     
                     "@rotation": [1, 0, 0, 1.5708],
                     "-children": [
-	        	{ "Inline": { "DEF": "MyInline", "@url" : [ "HumanoidComplete.x3dj" ] } }
+	        	{ "Inline": { "@DEF": "MyInline", "@url" : [ "HumanoidComplete.x3dj" ] } }
 		    ]
 	      }
         },
